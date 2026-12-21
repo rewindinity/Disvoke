@@ -1,0 +1,224 @@
+# codemap symbol index: generated, do not edit (refresh with `make map`).
+# <file>:<line> <kind> <name> [test] | <signature>
+src/app.rs:21 enum Page | pub enum Page
+src/app.rs:31 enum SettingsTab | pub enum SettingsTab
+src/app.rs:39 enum LogLevel | pub enum LogLevel
+src/app.rs:47 struct LogEntry | pub struct LogEntry
+src/app.rs:54 enum StatusKind | pub enum StatusKind
+src/app.rs:61 struct StatusMessage | pub struct StatusMessage
+src/app.rs:67 struct ReviewChannel | pub struct ReviewChannel
+src/app.rs:75 struct ReviewGroup | pub struct ReviewGroup
+src/app.rs:84 enum TreeRow | pub enum TreeRow
+src/app.rs:91 enum ModalState | pub enum ModalState
+src/app.rs:98 struct DmFetchedInfo | pub struct DmFetchedInfo
+src/app.rs:105 struct DmState | pub struct DmState
+src/app.rs:117 enum AppMsg | pub enum AppMsg
+src/app.rs:134 struct ProgressState | pub struct ProgressState
+src/app.rs:148 method ProgressState.new | pub fn new(ready_label: &str) -> Self
+src/app.rs:164 struct DisvokeApp | pub struct DisvokeApp
+src/app.rs:212 method DisvokeApp.new | pub fn new(cc: &eframe::CreationContext<'_>, rt: Arc<Runtime>, logo_image: Option<ColorImage>) -> Self
+src/app.rs:275 method DisvokeApp.palette | pub fn palette(&self) -> Palette
+src/app.rs:279 method DisvokeApp.set_theme | pub fn set_theme(&mut self, ctx: &Context, mode: ThemeMode)
+src/app.rs:289 method DisvokeApp.set_accent | pub fn set_accent(&mut self, ctx: &Context, accent: AccentColor)
+src/app.rs:299 method DisvokeApp.set_lang | pub fn set_lang(&mut self, lang: String)
+src/app.rs:312 method DisvokeApp.open_settings_tab | pub fn open_settings_tab(&mut self, tab: SettingsTab)
+src/app.rs:317 method DisvokeApp.has_unsaved_settings | pub fn has_unsaved_settings(&self) -> bool
+src/app.rs:321 method DisvokeApp.add_log | pub fn add_log(&mut self, text: impl Into<String>, level: LogLevel)
+src/app.rs:330 method DisvokeApp.pick_pack_folder | pub fn pick_pack_folder(&self, ctx: &Context)
+src/app.rs:344 method DisvokeApp.load_pack_path | pub fn load_pack_path(&mut self, path: PathBuf, ctx: &Context)
+src/app.rs:361 method DisvokeApp.apply_filter_and_review | pub fn apply_filter_and_review(&mut self)
+src/app.rs:393 method DisvokeApp.rebuild_review_tree | pub fn rebuild_review_tree(&mut self)
+src/app.rs:484 method DisvokeApp.rebuild_visible_rows | pub fn rebuild_visible_rows(&mut self)
+src/app.rs:501 method DisvokeApp.set_all_expanded | pub fn set_all_expanded(&mut self, expanded: bool)
+src/app.rs:511 method DisvokeApp.channel_selection_state | pub fn channel_selection_state(&self, g_idx: usize, c_idx: usize) -> TriState
+src/app.rs:532 method DisvokeApp.group_selection_state | pub fn group_selection_state(&self, g_idx: usize) -> TriState
+src/app.rs:555 method DisvokeApp.toggle_channel_selection | pub fn toggle_channel_selection(&mut self, g_idx: usize, c_idx: usize)
+src/app.rs:570 method DisvokeApp.toggle_group_selection | pub fn toggle_group_selection(&mut self, g_idx: usize)
+src/app.rs:591 method DisvokeApp.select_all_filtered | pub fn select_all_filtered(&mut self)
+src/app.rs:599 method DisvokeApp.deselect_all | pub fn deselect_all(&mut self)
+src/app.rs:603 method DisvokeApp.verify_token | pub fn verify_token(&mut self, ctx: &Context)
+src/app.rs:628 method DisvokeApp.pick_history_save_path | pub fn pick_history_save_path(&self, ctx: &Context)
+src/app.rs:644 method DisvokeApp.pick_history_open_file | pub fn pick_history_open_file(&self, ctx: &Context)
+src/app.rs:659 method DisvokeApp.clear_history | pub fn clear_history(&mut self)
+src/app.rs:673 method DisvokeApp.save_settings | pub fn save_settings(&mut self, ctx: &Context)
+src/app.rs:723 method DisvokeApp.start_dm_fetch | pub fn start_dm_fetch(&mut self, ctx: &Context)
+src/app.rs:783 method DisvokeApp.cancel_dm_fetch | pub fn cancel_dm_fetch(&mut self)
+src/app.rs:789 method DisvokeApp.apply_dm_filter | pub fn apply_dm_filter(&mut self)
+src/app.rs:818 method DisvokeApp.request_start_deletion | pub fn request_start_deletion(&mut self)
+src/app.rs:830 method DisvokeApp.start_deletion | pub fn start_deletion(&mut self, ctx: &Context)
+src/app.rs:956 method DisvokeApp.stop_deletion | pub fn stop_deletion(&mut self)
+src/app.rs:967 method DisvokeApp.process_messages | fn process_messages(&mut self, ctx: &Context)
+src/app.rs:1086 method DisvokeApp.handle_dm_fetch_event | fn handle_dm_fetch_event(&mut self, ev: DmFetchEvent, ctx: &Context)
+src/app.rs:1169 method DisvokeApp.handle_deletion_event | fn handle_deletion_event(&mut self, ev: DeletionEvent)
+src/app.rs:1366 method DisvokeApp.handle_dropped_files | fn handle_dropped_files(&mut self, ctx: &Context)
+src/app.rs:1382 method DisvokeApp.update | fn update(&mut self, ctx: &Context, _frame: &mut eframe::Frame)
+src/app.rs:1399 func decode_circle_avatar | fn decode_circle_avatar(bytes: &[u8]) -> Option<ColorImage>
+src/discord.rs:14 const BROWSER_USER_AGENT | const BROWSER_USER_AGENT: &str = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0";
+src/discord.rs:17 const RANDOM_CHARSET | const RANDOM_CHARSET: &[u8] = b"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+src/discord.rs:20 struct ValidatedUser | pub struct ValidatedUser
+src/discord.rs:27 enum DeletionEvent | pub enum DeletionEvent
+src/discord.rs:75 enum DmFetchEvent | pub enum DmFetchEvent
+src/discord.rs:90 struct StopSignal | pub struct StopSignal
+src/discord.rs:96 method StopSignal.new | pub fn new() -> Self
+src/discord.rs:103 method StopSignal.request_stop | pub fn request_stop(&self)
+src/discord.rs:108 method StopSignal.is_stopped | pub fn is_stopped(&self) -> bool
+src/discord.rs:112 method StopSignal.sleep_interruptible | async fn sleep_interruptible(&self, duration: Duration) -> bool
+src/discord.rs:124 struct DiscordUserResponse | struct DiscordUserResponse
+src/discord.rs:131 struct DmChannelResponse | struct DmChannelResponse
+src/discord.rs:136 struct ApiRecipient | struct ApiRecipient
+src/discord.rs:143 struct ApiChannel | struct ApiChannel
+src/discord.rs:150 struct ApiAuthor | struct ApiAuthor
+src/discord.rs:155 struct ApiMessage | struct ApiMessage
+src/discord.rs:166 func extract_snowflake | pub fn extract_snowflake(input: &str) -> Option<String>
+src/discord.rs:180 func build_replacement_content | pub fn build_replacement_content(cfg: &EditBeforeDeleteSettings) -> String
+src/discord.rs:200 func build_headers | fn build_headers(token: &str) -> Result<HeaderMap, String>
+src/discord.rs:211 func validate_token | pub async fn validate_token(client: &reqwest::Client, token: &str) -> Result<ValidatedUser, String>
+src/discord.rs:235 func fetch_avatar_bytes | pub async fn fetch_avatar_bytes( client: &reqwest::Client, user_id: &str, avatar_hash: &str, ) -> Option<Vec<u8>>
+src/discord.rs:248 func parse_error_reason | async fn parse_error_reason(resp: reqwest::Response) -> String
+src/discord.rs:259 func resolve_dm_channel | async fn resolve_dm_channel( client: &reqwest::Client, headers: &HeaderMap, target_id: &str, self_id: &str, ) -> Result<(String, String), String>
+src/discord.rs:323 func fetch_dm_messages | pub async fn fetch_dm_messages( client: reqwest::Client, token: String, target_id: String, stop: Arc<StopSignal>, tx: mpsc::UnboundedSender<DmFetchEvent>, repaint: impl Fn() + Sen…
+src/discord.rs:468 struct DeletionJob | pub struct DeletionJob
+src/discord.rs:480 func edit_message | async fn edit_message( client: &reqwest::Client, headers: &HeaderMap, url: &str, msg_id: &str, new_content: &str, stop: &StopSignal, send: &impl Fn(DeletionEvent), ) -> bool
+src/discord.rs:569 func run_deletion | pub async fn run_deletion(job: DeletionJob, repaint: impl Fn() + Send + Sync + 'static)
+src/discord.rs:815 module tests | mod tests
+src/discord.rs:819 func tests.extracts_snowflake_from_raw_id_and_url test | fn extracts_snowflake_from_raw_id_and_url()
+src/discord.rs:833 func tests.builds_custom_and_random_replacement_content test | fn builds_custom_and_random_replacement_content()
+src/history.rs:7 const AUTO_SAVE_INTERVAL | pub const AUTO_SAVE_INTERVAL: usize = 20;
+src/history.rs:11 struct HistoryPayload | pub struct HistoryPayload
+src/history.rs:19 func default_version | fn default_version() -> u32
+src/history.rs:24 struct DeletionHistory | pub struct DeletionHistory
+src/history.rs:31 method DeletionHistory.save_to_disk | pub fn save_to_disk(&self) -> bool
+src/history.rs:48 method DeletionHistory.load_from_path | pub fn load_from_path(path: &Path) -> Option<Vec<String>>
+src/history.rs:56 module tests | mod tests
+src/history.rs:61 func tests.roundtrip_history_file test | fn roundtrip_history_file()
+src/i18n.rs:6 const EMBEDDED_LOCALES | const EMBEDDED_LOCALES: &[(&str, &str)] = &[ ("en", include_str!("../locales/en.json")), ("pl", include_str!("../locales/pl.json")), ("de", include_str!("../locales/de.json")), ("…
+src/i18n.rs:20 struct LocaleInfo | pub struct LocaleInfo
+src/i18n.rs:25 struct I18n | pub struct I18n
+src/i18n.rs:32 method I18n.new | pub fn new(initial_lang: &str) -> Self
+src/i18n.rs:74 method I18n.set_lang | pub fn set_lang(&mut self, code: &str)
+src/i18n.rs:82 method I18n.list_locales | pub fn list_locales(&self) -> Vec<LocaleInfo>
+src/i18n.rs:92 method I18n.display_name | pub fn display_name<'a>(&'a self, code: &'a str) -> &'a str
+src/i18n.rs:99 method I18n.t | pub fn t<'a>(&'a self, key: &str) -> &'a str
+src/i18n.rs:105 method I18n.fmt | pub fn fmt(&self, key: &str, params: &[(&str, &str)]) -> String
+src/i18n.rs:114 func lookup | fn lookup<'a>(root: &'a Value, key: &str) -> Option<&'a str>
+src/i18n.rs:122 func locale_display_name | fn locale_display_name(code: &str, val: &Value) -> String
+src/i18n.rs:146 func external_locale_dirs | fn external_locale_dirs() -> Vec<PathBuf>
+src/i18n.rs:158 module tests | mod tests
+src/i18n.rs:162 func tests.collect_keys test | fn collect_keys(val: &Value, prefix: &str, out: &mut BTreeMap<String, String>)
+src/i18n.rs:181 func tests.extract_placeholders test | fn extract_placeholders(s: &str) -> BTreeSet<String>
+src/i18n.rs:197 func tests.loads_locales_and_formats_placeholders test | fn loads_locales_and_formats_placeholders()
+src/i18n.rs:210 func tests.all_embedded_locales_are_valid_and_complete test | fn all_embedded_locales_are_valid_and_complete()
+src/icons.rs:4 enum Icon | pub enum Icon
+src/icons.rs:42 func paint | pub fn paint(painter: &Painter, rect: Rect, icon: Icon, color: Color32)
+src/main.rs:3 module app | mod app;
+src/main.rs:4 module discord | mod discord;
+src/main.rs:5 module history | mod history;
+src/main.rs:6 module i18n | mod i18n;
+src/main.rs:7 module icons | mod icons;
+src/main.rs:8 module pack | mod pack;
+src/main.rs:9 module store | mod store;
+src/main.rs:10 module theme | mod theme;
+src/main.rs:11 module ui | mod ui;
+src/main.rs:17 const LOGO_PNG | const LOGO_PNG: &[u8] = include_bytes!("../assets/logo.png");
+src/main.rs:19 func load_logo_assets | fn load_logo_assets() -> (Option<IconData>, Option<ColorImage>)
+src/main.rs:44 func main | fn main() -> eframe::Result<()>
+src/pack.rs:9 struct Message | pub struct Message
+src/pack.rs:21 struct ChannelGroup | pub struct ChannelGroup
+src/pack.rs:26 struct ServerGroup | pub struct ServerGroup
+src/pack.rs:32 struct DmGroup | pub struct DmGroup
+src/pack.rs:38 struct PackData | pub struct PackData
+src/pack.rs:45 enum GroupType | pub enum GroupType
+src/pack.rs:51 struct FilteredMessage | pub struct FilteredMessage
+src/pack.rs:58 struct RawGuild | struct RawGuild
+src/pack.rs:64 struct RawChannelInfo | struct RawChannelInfo
+src/pack.rs:74 struct RawMessage | struct RawMessage
+src/pack.rs:83 func value_to_string | fn value_to_string(v: &Value) -> Option<String>
+src/pack.rs:91 func format_timestamp | pub(crate) fn format_timestamp(ts: &str) -> String
+src/pack.rs:107 func make_preview | pub(crate) fn make_preview(content: &str) -> String
+src/pack.rs:115 func parse_pack | pub fn parse_pack(folder_path: &Path) -> Result<PackData, String>
+src/pack.rs:261 func filter_pack | pub fn filter_pack( pack: &PackData, include_servers: bool, include_dms: bool, search: &str, ) -> Vec<FilteredMessage>
+src/pack.rs:304 module tests | mod tests
+src/pack.rs:309 func tests.parses_pack_and_preserves_64bit_snowflakes test | fn parses_pack_and_preserves_64bit_snowflakes()
+src/store.rs:8 enum ThemeMode | pub enum ThemeMode
+src/store.rs:16 method ThemeMode.next | pub fn next(self) -> Self
+src/store.rs:27 enum AccentColor | pub enum AccentColor
+src/store.rs:37 struct BatchModeSettings | pub struct BatchModeSettings
+src/store.rs:46 method BatchModeSettings.default | fn default() -> Self
+src/store.rs:59 enum EditContentMode | pub enum EditContentMode
+src/store.rs:67 struct EditBeforeDeleteSettings | pub struct EditBeforeDeleteSettings
+src/store.rs:75 method EditBeforeDeleteSettings.default | fn default() -> Self
+src/store.rs:87 struct Settings | pub struct Settings
+src/store.rs:99 method Settings.default | fn default() -> Self
+src/store.rs:113 struct Store | pub struct Store
+src/store.rs:118 method Store.new | pub fn new() -> Self
+src/store.rs:125 method Store.load | pub fn load(&self) -> Settings
+src/store.rs:132 method Store.save | pub fn save(&self, settings: &Settings) -> bool
+src/store.rs:146 module tests | mod tests
+src/store.rs:150 func tests.settings_json_matches_electron_schema test | fn settings_json_matches_electron_schema()
+src/store.rs:180 func tests.appearance_and_edit_settings_roundtrip test | fn appearance_and_edit_settings_roundtrip()
+src/theme.rs:10 const RADIUS | pub const RADIUS: u8 = 8;
+src/theme.rs:11 const RADIUS_LG | pub const RADIUS_LG: u8 = 12;
+src/theme.rs:14 struct Palette | pub struct Palette
+src/theme.rs:41 method Palette.from_config | pub fn from_config(mode: ThemeMode, accent: AccentColor) -> Self
+src/theme.rs:123 func accent_swatch | pub fn accent_swatch(accent: AccentColor) -> Color32
+src/theme.rs:132 func accent_colors | fn accent_colors(mode: ThemeMode, accent: AccentColor) -> (Color32, Color32, Color32, Color32, Color32)
+src/theme.rs:193 func configure_fonts | pub fn configure_fonts(ctx: &Context)
+src/theme.rs:236 func apply_theme | pub fn apply_theme(ctx: &Context, p: &Palette)
+src/theme.rs:320 func card_frame | pub fn card_frame(p: &Palette) -> Frame
+src/theme.rs:328 func inset_frame | pub fn inset_frame(p: &Palette) -> Frame
+src/theme.rs:336 func centered_column | pub fn centered_column(ui: &mut Ui, max_width: f32, add_contents: impl FnOnce(&mut Ui))
+src/theme.rs:354 func page_header | pub fn page_header(ui: &mut Ui, p: &Palette, icon: Icon, title: &str, subtitle: Option<&str>)
+src/theme.rs:380 func section_header | pub fn section_header(ui: &mut Ui, p: &Palette, icon: Icon, title: &str)
+src/theme.rs:390 func field_label | pub fn field_label(ui: &mut Ui, p: &Palette, text: &str)
+src/theme.rs:399 func field_hint | pub fn field_hint(ui: &mut Ui, p: &Palette, text: &str)
+src/theme.rs:405 func pill_badge | pub fn pill_badge(ui: &mut Ui, text: &str, bg: Color32, fg: Color32, border: Option<Color32>)
+src/theme.rs:429 func help_drawer | pub fn help_drawer( ui: &mut Ui, p: &Palette, id: &str, title: &str, open: &mut bool, steps: &[&str], )
+src/theme.rs:497 struct ButtonStyle | struct ButtonStyle
+src/theme.rs:507 func styled_button | fn styled_button( ui: &mut Ui, label: &str, icon: Option<Icon>, style: ButtonStyle, enabled: bool, ) -> Response
+src/theme.rs:580 func primary_button | pub fn primary_button(ui: &mut Ui, p: &Palette, icon: Option<Icon>, label: &str, enabled: bool) -> Response
+src/theme.rs:598 func danger_button | pub fn danger_button(ui: &mut Ui, p: &Palette, icon: Option<Icon>, label: &str, enabled: bool) -> Response
+src/theme.rs:616 func outline_button | pub fn outline_button(ui: &mut Ui, p: &Palette, icon: Option<Icon>, label: &str, enabled: bool) -> Response
+src/theme.rs:634 func small_button | pub fn small_button(ui: &mut Ui, p: &Palette, icon: Option<Icon>, label: &str, enabled: bool) -> Response
+src/theme.rs:652 func chip_button | pub fn chip_button(ui: &mut Ui, p: &Palette, icon: Icon, label: &str, active: bool) -> Response
+src/theme.rs:670 func render_inline_rich_text | pub fn render_inline_rich_text(ui: &mut Ui, p: &Palette, text: &str)
+src/theme.rs:743 func format_number | pub fn format_number(n: usize) -> String
+src/theme.rs:757 enum TriState | pub enum TriState
+src/theme.rs:763 func paint_tristate_checkbox | pub fn paint_tristate_checkbox( painter: &egui::Painter, rect: Rect, state: TriState, p: &Palette, alpha: f32, )
+src/theme.rs:812 func paint_dashed_rect | pub fn paint_dashed_rect( painter: &egui::Painter, rect: Rect, stroke: Stroke, dash: f32, gap: f32, )
+src/ui/dashboard.rs:9 func render | pub fn render(app: &mut DisvokeApp, ui: &mut Ui, p: &Palette)
+src/ui/dashboard.rs:36 func render_account_card | fn render_account_card(app: &mut DisvokeApp, ui: &mut Ui, p: &Palette)
+src/ui/dashboard.rs:132 func render_step_guide | fn render_step_guide(app: &mut DisvokeApp, ui: &mut Ui, p: &Palette)
+src/ui/dashboard.rs:287 struct MethodCardSpec | struct MethodCardSpec<'a>
+src/ui/dashboard.rs:297 func measure_method_card | fn measure_method_card(ui: &Ui, p: &Palette, card_w: f32, spec: &MethodCardSpec<'_>) -> f32
+src/ui/dashboard.rs:314 func paint_method_card | fn paint_method_card( ui: &mut Ui, p: &Palette, rect: Rect, spec: &MethodCardSpec<'_>, ) -> bool
+src/ui/dashboard.rs:404 func render_method_cards | fn render_method_cards(app: &mut DisvokeApp, ui: &mut Ui, p: &Palette)
+src/ui/dashboard.rs:483 func render_stats_grid | fn render_stats_grid(app: &DisvokeApp, ui: &mut Ui, p: &Palette)
+src/ui/dm.rs:7 func render | pub fn render(app: &mut DisvokeApp, ui: &mut Ui, ctx: &egui::Context, p: &Palette)
+src/ui/dm.rs:220 func render_active_safety_chips | pub fn render_active_safety_chips(app: &mut DisvokeApp, ui: &mut Ui, p: &Palette)
+src/ui/mod.rs:1 module dashboard | mod dashboard;
+src/ui/mod.rs:2 module dm | mod dm;
+src/ui/mod.rs:3 module pack | mod pack;
+src/ui/mod.rs:4 module progress | mod progress;
+src/ui/mod.rs:5 module review | mod review;
+src/ui/mod.rs:6 module settings | mod settings;
+src/ui/mod.rs:18 func render_app | pub fn render_app(app: &mut DisvokeApp, ctx: &Context)
+src/ui/mod.rs:42 func render_titlebar | fn render_titlebar(app: &mut DisvokeApp, ctx: &Context, p: &Palette)
+src/ui/mod.rs:110 func titlebar_btn | fn titlebar_btn(ui: &mut Ui, p: &Palette, icon: Icon, danger: bool, tooltip: &str) -> egui::Response
+src/ui/mod.rs:136 func render_sidebar | fn render_sidebar(app: &mut DisvokeApp, ctx: &Context, p: &Palette)
+src/ui/mod.rs:224 func render_sidebar_account_pill | fn render_sidebar_account_pill( app: &mut DisvokeApp, ui: &mut Ui, p: &Palette, compact: bool, connected_lbl: &str, not_connected_lbl: &str, )
+src/ui/mod.rs:300 func sidebar_section | fn sidebar_section(ui: &mut Ui, p: &Palette, compact: bool, title: &str)
+src/ui/mod.rs:322 func sidebar_item | fn sidebar_item( app: &mut DisvokeApp, ui: &mut Ui, p: &Palette, compact: bool, page: Page, icon: Icon, label: &str, badge: Option<&str>, )
+src/ui/mod.rs:401 func render_sidebar_footer | fn render_sidebar_footer( app: &mut DisvokeApp, ctx: &Context, ui: &mut Ui, p: &Palette, compact: bool, )
+src/ui/mod.rs:585 func accent_dot | fn accent_dot( app: &mut DisvokeApp, ctx: &Context, ui: &mut Ui, p: &Palette, accent: AccentColor, tooltip: &str, size: f32, )
+src/ui/mod.rs:617 func render_modals | fn render_modals(app: &mut DisvokeApp, ctx: &Context, p: &Palette)
+src/ui/mod.rs:685 func handle_window_resize | fn handle_window_resize(ctx: &Context)
+src/ui/pack.rs:10 func render | pub fn render(app: &mut DisvokeApp, ui: &mut Ui, ctx: &Context, p: &Palette)
+src/ui/progress.rs:9 func render | pub fn render(app: &mut DisvokeApp, ui: &mut Ui, p: &Palette)
+src/ui/progress.rs:155 func stat_card | fn stat_card( ui: &mut Ui, p: &Palette, width: f32, value: &str, label: &str, num_color: Color32, bg: Color32, )
+src/ui/review.rs:10 func render | pub fn render(app: &mut DisvokeApp, ui: &mut Ui, p: &Palette)
+src/ui/settings.rs:11 func render | pub fn render(app: &mut DisvokeApp, ui: &mut Ui, ctx: &Context, p: &Palette)
+src/ui/settings.rs:74 func render_account_tab | fn render_account_tab(app: &mut DisvokeApp, ui: &mut Ui, ctx: &Context, p: &Palette)
+src/ui/settings.rs:139 func render_cleaning_tab | fn render_cleaning_tab(app: &mut DisvokeApp, ui: &mut Ui, p: &Palette)
+src/ui/settings.rs:333 func render_history_tab | fn render_history_tab(app: &mut DisvokeApp, ui: &mut Ui, ctx: &Context, p: &Palette)
+src/ui/settings.rs:406 func render_appearance_tab | fn render_appearance_tab(app: &mut DisvokeApp, ui: &mut Ui, ctx: &Context, p: &Palette)
+src/ui/settings.rs:640 func render_status | fn render_status(ui: &mut Ui, p: &Palette, status: &StatusMessage)

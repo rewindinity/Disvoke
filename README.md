@@ -1,71 +1,74 @@
 # Disvoke
 
-![Disvoke Icon](assets/logo.png)
+<p align="center">
+  <img src="assets/logo.svg" alt="Disvoke Logo" width="120" height="120">
+</p>
 
-**Disvoke** is a native Rust desktop application built with `egui` (`eframe`) designed to help you efficiently and safely delete your past messages using a Discord GDPR privacy data pack.
+**Disvoke** deletes your old Discord messages: direct messages and server messages, in bulk,
+safely and at a pace Discord accepts. It is a small native desktop app for Linux, Windows and macOS.
 
-Whether you want to clean up your Direct Messages (DMs) or wipe your history from Discord servers, Disvoke automates the process with minimal memory footprint while respecting Discord's API rate limits.
+It reads the list of your messages from the data package Discord gives you on request
+(Settings → Privacy & Safety → _Request all of my data_), lets you pick what to remove, and deletes
+it. One DM conversation can also be cleared without the data package.
+
+## Install
+
+**Linux and macOS**
+
+```sh
+curl -fsSL https://sh.rewindinity.dev/disvoke.sh | bash
+```
+
+**Windows** (Command Prompt)
+
+```bat
+curl -fsSLo disvoke-install.bat https://sh.rewindinity.dev/disvoke.bat && disvoke-install.bat
+```
+
+The installer downloads the latest release from GitHub, checks its SHA-256 checksum and installs
+it for your user. Run it again to update or uninstall. Prefer to do it by hand? Download the file
+for your system from the [Releases page](https://github.com/rewindinity/Disvoke/releases): it is a
+single executable with nothing else to install. Details:
+[docs/getting-started.md](docs/getting-started.md).
+
+## Use
+
+1. Request your data from Discord and wait for the e-mail with the ZIP file. Extract it.
+2. Start Disvoke, open **Settings** and paste your Discord token.
+   Your token is like a password: never share it.
+3. Load the extracted folder (or drop it on the window), choose the conversations and filters.
+4. Review the selection and start. You can stop at any time; with a history file the next run
+   skips what was already deleted.
+
+Step-by-step guide with every option: [docs/usage.md](docs/usage.md).
 
 ## Features
 
-- **Lightweight Native UI:** Rebuilt in Rust with `egui`, featuring a responsive layout, guided workflow, crisp vector icons, Dark / Dark OLED / Light themes, and customizable color accents (Orange default, Blue, Green, Red).
-- **Comprehensive Deletion:** Delete both Direct Messages (DMs) and Server (Guild) messages parsed directly from your Discord data pack.
-- **Direct DM Cleaner (No Privacy Pack Needed):** Clear any DM conversation by providing only your account token and a DM Channel ID (or recipient User ID).
-- **Edit Before Deleting:** Optionally overwrite message contents with specific custom text or fresh random alphanumeric strings before deleting each message.
-- **Smart Rate Limiting & Batch Mode:** Configurable deletion delays with quick safety presets, automatic HTTP 429 retry handling, and optional anti-ban batch mode with randomized batch sizes and inter-batch breaks.
-- **Resumable Deletion History:** Track deleted message IDs in a JSON file with automatic saving every 20 deletions and skip already-deleted messages in future sessions.
-- **Multilanguage Support:** Built-in support for 10 languages (English, Polish, German, Dutch, Czech, Slovak, Russian, Italian, Spanish, French), plus runtime loading of additional locale JSON files from `locales/`.
-- **Cross-Platform:** Runs natively on Linux, Windows, and macOS.
-
----
-
-## Getting Started
-
-### Option 1: Download from Releases
-
-Download the pre-built executable for your operating system from the [Releases](https://github.com/Rewindinity/Disvoke/releases) page.
-
-### Option 2: Build from Source
-
-#### Prerequisites
-
-- **Rust toolchain** (Edition 2024 / `rustc` 1.85+ and `cargo`)
-- On Linux: standard X11/Wayland and OpenGL development headers, plus GTK3 or xdg-desktop-portal for native file dialogs.
-
-#### Clone and Run
-
-```bash
-git clone https://github.com/Rewindinity/Disvoke.git
-cd Disvoke
-cargo run --release
-```
-
-#### Building Release Binaries
-
-You can use `cargo build --release` directly or the helper script `./build.sh`:
-
-```bash
-# Build optimized release binary for current host
-./build.sh
-
-# Or build directly with Cargo
-cargo build --release
-```
-
-The compiled executable will be located at `target/release/disvoke` (or `target/release/disvoke.exe` on Windows).
-
----
-
-## How to Use
-
-1. **Request your Data:** Go to Discord Settings -> Privacy & Safety -> "Request all of my data". Wait for Discord to email you the ZIP file.
-2. **Extract the Pack:** Extract the downloaded ZIP file to a folder on your computer.
-3. **Get your Token:** Obtain your Discord account authorization token. _(Do not share your token with anyone.)_
-4. **Run Disvoke:** Open the app, configure your token and deletion options in **Settings**, and load the extracted data pack folder (or drag and drop it into the window).
-5. **Review & Delete:** Filter the messages you want to remove, review the selection, and start the deletion process.
-
----
+- Direct messages and server messages from the data package, with filters and a review step.
+- DM cleaner that needs only a channel or user ID, no data package.
+- Optional overwrite of each message (custom or random text) before it is deleted.
+- Rate limiting with safety presets, automatic retry on HTTP 429, optional batch mode with random
+  pauses.
+- Resumable history file: interrupted runs continue where they stopped.
+- Dark, Dark OLED and Light themes with four accent colours.
+- 10 languages built in; more can be added as JSON files without rebuilding.
 
 ## Disclaimer
 
-Automating user accounts (self-botting) is technically against Discord's Terms of Service. Disvoke includes rate-limiting and batch mode options to mitigate risks, but you use this software entirely at your own risk. The developers of Disvoke are not responsible for any account bans, suspensions, or lost data resulting from the use of this application.
+Automating a user account (self-botting) is against Discord's Terms of Service. Disvoke limits its
+request rate to reduce the risk, but you use it entirely at your own risk. The authors are not
+responsible for suspended accounts or lost data.
+
+## Documentation
+
+| Document                                           | For                                           |
+| -------------------------------------------------- | --------------------------------------------- |
+| [docs/getting-started.md](docs/getting-started.md) | Installing, updating, uninstalling            |
+| [docs/usage.md](docs/usage.md)                     | Every screen and option, where files are kept |
+| [docs/architecture.md](docs/architecture.md)       | How the app works inside                      |
+| [docs/development.md](docs/development.md)         | Building, testing, translating, releasing     |
+| [AGENTS.md](AGENTS.md)                             | Instructions for code agents                  |
+
+## License
+
+MIT, see [LICENSE](LICENSE).
